@@ -1,1 +1,1 @@
-[[_TOC_]]
+See the [installation](Installation) to get Started!
