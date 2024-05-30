@@ -11,7 +11,7 @@ then you can run it using:
 python3 pack.py [args] [options]
 ```
 
-You can also use the install.sh script to install pack globally (make sure that pack.py is in the same directory)
+You can also use the install.sh script to install pack globally after you install the dependencies above (make sure that pack.py is in the same directory)
 ```bash
 chmod u+x install.sh
 ./install.sh
@@ -26,10 +26,11 @@ To edit your configuration you can either navigate to `~/.pack` and edit `pack.t
 ```bash
 pack edit
 ```
-to edit it using your default editor (defined by $EDITOR)
+to edit it using your default editor (defined by $EDITOR or if not defined defaults to nano)
 or you can pass one into like (using neovim):
 ```bash
 pack edit nvim
 ```
 
 To get started with your configuration see the [[Quick Start]]
+

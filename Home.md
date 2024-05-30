@@ -1,1 +1,1 @@
-Welcome to the Pack wiki!
+[[_TOC_]]
