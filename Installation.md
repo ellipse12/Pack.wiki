@@ -11,7 +11,8 @@ then you can run it using:
 python3 pack.py [args] [options]
 ```
 
-You can also use the install.sh script to install pack globally after you install the dependencies above (make sure that pack.py is in the same directory)
+**Recommended**
+You can also use the install.sh script to install pack globally after you install the dependencies above (make sure that pack.py is in the same directory) 
 ```bash
 chmod u+x install.sh
 ./install.sh

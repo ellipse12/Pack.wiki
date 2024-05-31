@@ -12,21 +12,27 @@ python = "python3" #here is where you define the package name specefic to your s
 
 [system.YOUR_SYSTEM_HERE.commands]
 install = "apt-get install ${package.id}" #this is the command that is run for every package above, replace it with the package manager of your system (if you are on arch (by the way) you could replace it with "pacman -S ${package.id})
-
-#At the moment there is no way to uninstall packages
+uninstall = "apt-get remove ${package.id}" #both of these are required!
 ```
-Once you set this up you can run
-```
-pack install
-```
-to install all of the listed packages.
 
 ### Commands
 After you create this basic config, some convenience commands can now be used
+
+```
+pack install
+```
+This will run the install command on all of the new packages in `pack.packages`
+
+```
+pack clean
+```
+This will run the uninstall command on all of the removed packages in pack.packages (if you remove the pack.lock file this will do nothing!)
+
 ```
 pack add [package]
 ```
-this will add the package to your package list , and if the system package is not present then it will add it as `package = "package"`
+This will add the specified package to your package list , and if the system package is not present then it will add it as `package = "package"`
+
 ```
 pack remove [package]
 ```
@@ -35,18 +41,15 @@ this will remove the package from your packages list (it will _not_ uninstall an
 ```
 pack run [command]
 ```
-this will run a command specified in system.your_system.commands.
+this will run an arbitrary command from `system.your_system.commands`.
 for example if you have
 ```toml
 [system.apt.commands]
 install = ...
 echo = "echo Hello, World!"
 ```
-you can run
+Then if ran:
 ```
 pack run echo
-```
-and it will output
-```
-Hello, World!
+-> Hello, World!
 ```
