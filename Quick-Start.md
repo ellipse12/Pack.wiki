@@ -7,12 +7,12 @@ system = "" #change to the system you define below
 packages = ["python"] #here is where all of your installed packages go
 
 [system.YOUR_SYSTEM_HERE.packages]
-python = "python3" #here is where you define the package name specefic to your system
-#the first part of the expression (python), can be named anything, and is what you put in your packages above
+python = "python3" #here is where you define the package name specific to your system
+#the first part of the expression (python), can be named anything, and is what you put in the packages list above
 
 [system.YOUR_SYSTEM_HERE.commands]
-install = "apt-get install ${package.id}" #this is the command that is run for every package above, replace it with the package manager of your system (if you are on arch (by the way) you could replace it with "pacman -S ${package.id})
-uninstall = "apt-get remove ${package.id}" #both of these are required!
+install = "sudo apt-get install ${package.id}" #this is the command that is run for every package above, replace it with the package manager of your system (if you are on arch (by the way) you could replace it with "pacman -S ${package.id})
+uninstall = "sudo apt-get remove ${package.id}" #both of these are required!
 ```
 
 ### Commands
