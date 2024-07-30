@@ -45,10 +45,10 @@ this will run an arbitrary command from `system.your_system.commands`.
 for example if you have
 ```toml
 [system.apt.commands]
-install = ...
+install = #...
 echo = "echo Hello, World!"
 ```
-Then if ran:
+Then run:
 ```
 pack run echo
 -> Hello, World!
