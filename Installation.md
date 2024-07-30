@@ -8,15 +8,15 @@ pip install tomlkit
 ```
 then you can run it using:
 ```bash
-python3 pack.py [args] [options]
+python3 pack [args] [options]
 ```
 
-**Recommended**
-You can also use the install.sh script to install pack globally after you install the dependencies above (make sure that pack.py is in the same directory) 
+You can also add pack to path by making it executable
 ```bash
-chmod u+x install.sh
-./install.sh
+chmod +x pack
 ```
+And then move it to a folder that is in PATH.
+Note that the default pack location is ~/.pack
 Then you can use it like:
 ```bash
 pack [args] [options]
